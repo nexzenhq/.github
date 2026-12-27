@@ -24,13 +24,27 @@ We're a small design and development collective. These are the apps we build in 
       <a href="https://github.com/nexzenhq/wappy"><img src="https://raw.githubusercontent.com/nexzenhq/.github/main/profile/assets/wappy.png" alt="The Wappy popup listing a website's tech stack" /></a>
       <h3><a href="https://github.com/nexzenhq/wappy">Wappy</a></h3>
       <p>A browser extension that shows what a site is built with, and why it thinks so. It only runs when you click it.</p>
-      <p><a href="https://wappy-theta.vercel.app">Website</a> · <a href="https://github.com/nexzenhq/wappy#develop">Build from source</a></p>
+      <p><a href="https://wappy.nexzen.sh">Website</a> · <a href="https://github.com/nexzenhq/wappy#develop">Build from source</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nexzenhq/glassrune"><img src="https://raw.githubusercontent.com/nexzenhq/.github/main/profile/assets/glassrune.png" alt="A note open in the Glassrune markdown editor" /></a>
       <h3><a href="https://github.com/nexzenhq/glassrune">Glassrune</a></h3>
       <p>A markdown editor for macOS and Windows, ported from <a href="https://github.com/joelbqz/writer-computer">Writer Computer</a> to Electrobun. Still early.</p>
-      <p><a href="https://github.com/nexzenhq/glassrune/releases/tag/nightly">Nightly build</a></p>
+      <p><a href="https://glassrune.nexzen.sh">Website</a> · <a href="https://github.com/nexzenhq/glassrune/releases/tag/nightly">Nightly build</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nexzenhq/mitty"><img src="https://raw.githubusercontent.com/nexzenhq/.github/main/profile/assets/mitty.png" alt="The Mitty command palette open over a web page" /></a>
+      <h3><a href="https://github.com/nexzenhq/mitty">Mitty</a></h3>
+      <p>A Raycast-style command palette and search bar for Chrome. Search tabs, bookmarks and history, run !bangs, or do math and conversions from one box.</p>
+      <p><a href="https://mitty.nexzen.sh">Website</a> · <a href="https://github.com/nexzenhq/mitty#install">Build from source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nexzenhq/riha-notes"><img src="https://raw.githubusercontent.com/nexzenhq/.github/main/profile/assets/riha-notes.png" alt="A page in Riha Notes with hearts, stars and arrows drawn by hand" /></a>
+      <h3><a href="https://github.com/nexzenhq/riha-notes">Riha Notes</a></h3>
+      <p>A handwriting app for Android tablets and phones. Write by hand, mark up PDFs and search your notes, with everything stored on your device.</p>
+      <p><a href="https://rihanotes.nexzen.sh">Website</a> · <a href="https://github.com/nexzenhq/riha-notes/releases/latest">Download APK</a></p>
     </td>
   </tr>
 </table>
